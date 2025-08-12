@@ -1,0 +1,471 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004080;
+    padding: 1rem 2rem;
+}
+
+nav .logo {
+    color: #fff;
+    font-size: 1.5 rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav .nav-links li a:hover {
+    color: #ffcc00;
+}
+
+/* HERO SECTION */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #004080;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #555;
+}
+
+.hero-text button {
+    padding: 0.8rem 2rem;
+    background-color: #004080;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-text button:hover {
+    background-color: #003366;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.about-us .container {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 20px; /* Resim ile metin arası boşluk */
+}
+
+.circular-image img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ccc; /* İstersen sınır ekleyebilirsin */
+}
+
+.text-content {
+  max-width: 600px;
+}
+
+.text-content h2 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.text-content p {
+  line-height: 1.5;
+  color: #444;
+}
+.features {
+    text-align: center;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.features h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #004080;
+}
+
+.features p {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+    color: #555;
+}
+
+/* Grid container: 3 sütunlu düzen */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem; /* Sütunlar arası boşluk */
+}
+
+/* Her bir feature öğesi */
+.feature-item {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+}
+
+.feature-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.feature-item h3 {
+    margin-bottom: 0.5rem;
+    color: #004080;
+}
+
+.feature-item p {
+    color: #666;
+    font-size: 1rem;
+}
+
+/* Responsive: ekran küçüldüğünde sütun sayısını azalt */
+@media (max-width: 900px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+.content-block {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content-block.reverse {
+  flex-direction: row-reverse;
+}
+
+.image-container img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.text-container {
+  flex: 1;
+}
+
+.text-container h2 {
+  color: #004080;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.text-container p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Responsive düzen */
+@media (max-width: 900px) {
+  .content-block {
+    flex-direction: column;
+    text-align: center;
+  }
+  .content-block.reverse {
+    flex-direction: column;
+  }
+  .image-container img {
+    max-width: 100%;
+  }
+}
+.team-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-section h2 {
+  font-size: 2.5rem;
+  color: #004080;
+  margin-bottom: 0.5rem;
+}
+
+.team-section h3 {
+  font-size: 1.4rem;
+  color: #555;
+  margin-bottom: 3rem;
+}
+
+/* Profile grid flex-wrap ile */
+.profile-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Her profil öğesi */
+.profile-item {
+  flex: 0 1 150px; /* 150px genişliğinde esnek ama sınırlandırılmış */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-item img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+}
+
+.profile-item p {
+  font-weight: 600;
+  color: #333;
+}
+.pricing-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pricing-section h2 {
+  font-size: 2.5rem;
+  color: #004080;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-section h3 {
+  font-size: 1.3rem;
+  color: #555;
+  margin-bottom: 3rem;
+}
+
+/* Kart kapsayıcı */
+.card-container {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Her kart */
+.card {
+  background-color: #ffdd00; /* Sarı arka plan */
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  flex: 0 1 300px;
+  text-align: left;
+  color: #333;
+}
+
+.card h2 {
+  margin-bottom: 1rem;
+}
+
+.card ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.card ul li {
+  margin-bottom: 0.7rem;
+  font-weight: 600;
+}
+
+/* Responsive: mobilde kartları alt alta koy */
+@media (max-width: 900px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.faq-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.faq-section h2 {
+  font-size: 2.5rem;
+  color: #004080;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.faq-section h3 {
+  text-align: center;
+  color: #555;
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+}
+
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Soru ve cevaplar arasında boşluk */
+}
+
+.faq-item {
+  background-color: #f9f9f9; /* Hafif gri arka plan */
+  border: 1px solid #ddd; /* İnce kenarlık */
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.faq-item h3 {
+  font-size: 1.2rem;
+  color: #004080; /* Soru başlıklarını öne çıkar */
+  margin-bottom: 0.5rem;
+}
+
+.faq-item p {
+  color: #444;
+  line-height: 1.6;
+}
+/* İletişim bölümü */
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.contact-text {
+  flex: 1;
+}
+
+.contact-text h3 {
+  font-size: 2rem;
+  color: #004080;
+  margin-bottom: 1rem;
+}
+
+.contact-text p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.contact-map {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Footer */
+footer {
+  background-color: #004080;
+  color: white;
+  padding: 2rem 1rem 1rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.footer-content ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.footer-content ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-content ul li a:hover {
+  color: #ffcc00;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Responsive düzen */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}
